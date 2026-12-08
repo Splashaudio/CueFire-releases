@@ -1,9 +1,12 @@
 {
-  "version": "1.3.0",
-  "notes": "Fade in and fade out for each cue.",
+  "version": "1.3.1",
+  "notes": "A loading window while CueFire opens.",
+  "versions": {
+    "mac": "1.3.0"
+  },
   "download": {
-    "mac": "https://github.com/Splashaudio/CueFire-releases/releases/download/v1.3.0/CueFire-1.3.0-macOS.zip",
-    "windows": "https://github.com/Splashaudio/CueFire-releases/releases/download/v1.3.0/CueFire-1.3.0-Windows.zip"
+    "mac": "https://github.com/Splashaudio/CueFire-releases/releases/download/v1.3.1/CueFire-1.3.0-macOS.zip",
+    "windows": "https://github.com/Splashaudio/CueFire-releases/releases/download/v1.3.1/CueFire-1.3.1-Windows.zip"
   },
   "page": "https://github.com/Splashaudio/CueFire-releases/releases/latest"
 }
