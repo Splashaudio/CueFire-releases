@@ -24,9 +24,7 @@ Requires macOS 14 (Sonoma) or later on an Apple silicon Mac (M1 or newer).
 
 1. Download `CueFire-<version>-macOS.zip` from the latest release and double-click it to unzip.
 2. Drag **CueFire** into your **Applications** folder.
-3. The first time, **right-click CueFire and choose Open**, then click **Open** again.
-
-CueFire isn't notarised by Apple yet, so a plain double-click the first time says it "can't be opened" or "can't be checked for malicious software". If that happens, open **System Settings ▸ Privacy & Security**, scroll down, and click **Open Anyway** next to the CueFire message. You only need to do this once.
+3. Double-click **CueFire** to open it. It is signed and notarised by Apple, so it opens like any other Mac app. macOS may ask you to confirm the first time because it came from the internet: click **Open**.
 
 ## Windows
 
